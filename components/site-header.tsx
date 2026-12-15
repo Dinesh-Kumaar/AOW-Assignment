@@ -16,7 +16,7 @@ export default function SiteHeader() {
 
   return (
     <div className="w-full fixed top-0 left-0 z-50">
-      <nav className="flex flex-col w-full md:w-4/5 lg:w-3/5 xl:w-1/2 mx-auto bg-[#335f92] text-white rounded-b-3xl">
+      <nav className="flex flex-col w-full md:w-4/5 lg:w-3/5 xl:w-1/2 mx-auto bg-[#ffffff] text-black rounded-b-3xl">
         <div className="flex items-center px-4 py-2">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3.5 py-2 shrink-0">
@@ -62,7 +62,7 @@ export default function SiteHeader() {
               href="/"
               className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/"
                 ? "text-yellow-400 font-semibold"
-                : "text-white"
+                : "text-black"
                 }`}
             >
               <span>Home</span>
@@ -72,7 +72,7 @@ export default function SiteHeader() {
               href="/about"
               className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/about"
                 ? "text-yellow-400 font-semibold"
-                : "text-white"
+                : "text-black"
                 }`}
             >
               <span>About Us</span>
@@ -82,7 +82,7 @@ export default function SiteHeader() {
               href="/services"
               className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/services"
                 ? "text-yellow-400 font-semibold"
-                : "text-white"
+                : "text-black"
                 }`}
             >
               <span>Services</span>
@@ -92,7 +92,7 @@ export default function SiteHeader() {
               href="/blog"
               className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/blog"
                 ? "text-yellow-400 font-semibold"
-                : "text-white"
+                : "text-black"
                 }`}
             >
               <span>Blog</span>

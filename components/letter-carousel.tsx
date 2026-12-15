@@ -66,19 +66,18 @@ export default function LetterCarousel() {
   }, [currentSlide, isAnimating]);
 
   return (
-    <div className="max-w-7xl mx-auto px-6">
-      <div className="relative overflow-hidden rounded-xl bg-white shadow-lg">
-        <div className="relative h-[300px] w-full">
+    <div className="w-full">
+      <div className="relative overflow-hidden w-full bg-white">
+        <div className="relative w-full h-[calc(100vh-80px)] min-h-[500px]">
           {slides.map((slide, index) => (
             <div
               key={index}
-              className={`absolute inset-0 w-full h-full transition-all duration-500 ease-in-out ${
-                index === currentSlide
+              className={`absolute inset-0 w-full h-full transition-all duration-500 ease-in-out ${index === currentSlide
                   ? "opacity-100 translate-x-0"
                   : index < currentSlide
-                  ? "opacity-0 -translate-x-full"
-                  : "opacity-0 translate-x-full"
-              }`}
+                    ? "opacity-0 -translate-x-full"
+                    : "opacity-0 translate-x-full"
+                }`}
             >
               {/* Background Image with Overlay */}
               <div className="absolute inset-0 z-0">
@@ -89,28 +88,17 @@ export default function LetterCarousel() {
                   className="object-cover"
                   priority={index === 0}
                 />
-                <div className="absolute inset-0 bg-black/30 backdrop-blur-[2px]"></div>
               </div>
 
               <div className="flex flex-col h-full relative z-10">
                 {/* Letters row */}
-                <div className="flex justify-center items-center py-8 gap-4">
-                  {slide.letters.map((letter, letterIndex) => (
-                    <div
-                      key={letterIndex}
-                      className="w-16 h-16 md:w-20 md:h-20 flex items-center justify-center bg-gradient-to-br from-[#00418d] to-[#0066cc] text-white text-3xl md:text-4xl font-bold rounded-lg shadow-md transform hover:scale-110 transition-transform"
-                    >
-                      {letter}
-                    </div>
-                  ))}
-                </div>
+                
 
                 {/* Content */}
-                <div className="text-center px-6 py-4">
-                  <h3 className="text-2xl font-bold text-white mb-2">
+                <div className="px-6 py-6">
+                  <h5 className="inline-block font-sans font-bold  md:text-4xl tracking-tight bg-gradient-to-r from-[#2356D8] via-[#8E9475] to-[#F4C921] bg-clip-text text-transparent">
                     {slide.title}
-                  </h3>
-                  <p className="text-white/90">{slide.description}</p>
+                  </h5>
                 </div>
               </div>
             </div>
@@ -139,9 +127,8 @@ export default function LetterCarousel() {
             <button
               key={index}
               onClick={() => setCurrentSlide(index)}
-              className={`w-2.5 h-2.5 rounded-full transition-all ${
-                index === currentSlide ? "bg-[#f73e5d] w-8" : "bg-white/70"
-              }`}
+              className={`w-2.5 h-2.5 rounded-full transition-all ${index === currentSlide ? "bg-[#f73e5d] w-8" : "bg-white/70"
+                }`}
               aria-label={`Go to slide ${index + 1}`}
             />
           ))}

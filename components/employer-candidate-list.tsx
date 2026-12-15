@@ -17,6 +17,15 @@ export default function EmployerCandidateList() {
     }
   };
 
+  const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = "/downloads/SkillKwiz-view-report-dummy-file.pdf"
+    link.download = "SkillKwiz-view-report-dummy-file.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
   const candidates = [
     {
       id: 1,
@@ -238,7 +247,10 @@ export default function EmployerCandidateList() {
                     </div>
                   </div>
                 </div>
-                <button className="bg-[#00bcd4] text-white px-4 py-2 rounded-lg hover:bg-[#00a5bb]">
+                <button
+                  type="button"
+                  onClick={handleDownload}
+                  className="bg-[#00bcd4] text-white px-4 py-2 rounded-lg hover:bg-[#00a5bb]">
                   View Report
                 </button>
               </div>
