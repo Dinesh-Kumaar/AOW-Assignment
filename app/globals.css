@@ -26,6 +26,23 @@ body {
   }
 }
 
+@font-face {
+  font-family: 'AardvarkCafe';
+  src: url('/fonts/AardvarkCafe.TTF') format('truetype'); /* Update filename & format ('opentype' if .otf) */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GardensC_03_01';
+  src: url('/fonts/GardensC_03_1.otf') format('opentype'); /* Update filename & format ('truetype' if .ttf) */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 @layer base {
   :root {
     --background: 0 0% 100%;

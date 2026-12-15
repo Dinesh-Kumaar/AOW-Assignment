@@ -18,7 +18,7 @@ export default function AboutPage() {
         </video>
         <div className="max-w-7xl mx-auto px-6 py-16 relative z-10">
           <h1 className="text-4xl md:text-5xl font-bold text-center mb-6">
-            ELEVATE YOUR BUSINESS
+            ELEVATE YOUR BUSINESS 
           </h1>
           <p className="text-center max-w-3xl mx-auto text-sm mb-8">
             Skill Assessments Done With The Utmost Knowledge, Integrity, Trust,

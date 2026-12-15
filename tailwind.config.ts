@@ -16,6 +16,14 @@ const config: Config = {
           '50%': { transform: 'translateY(-10px)' },
         },
       },
+      // Inside theme.extend in tailwind.config.ts
+      // Inside theme.extend in tailwind.config.ts
+      fontFamily: {
+        aardvark: ['"AardvarkCafe"', "sans-serif"],
+        gardens: ['"GardensC_03_1"', "sans-serif"],
+      },
+
+
       animation: {
         float: 'float 4s ease-in-out infinite',
         'float-delay-1': 'float 4s ease-in-out infinite 1s',

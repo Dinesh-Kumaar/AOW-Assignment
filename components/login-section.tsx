@@ -1,178 +1,19 @@
 import { Play } from "lucide-react"
-
+import Image from "next/image"
 export default function LoginSection() {
   return (
     <section className="py-16 bg-[#000c2a]">
       <div className="max-w-5xl mx-auto px-6">
         <div className="bg-white rounded-lg overflow-hidden shadow-xl flex flex-col md:flex-row">
           {/* Left side - Skill Assessment Library */}
-          <div className="w-full md:w-1/2 p-8 relative">
-            <div className="flex flex-col h-full">
-              <div className="text-center mb-6">
-                <h2 className="text-4xl font-bold">
-                  <span className="text-[#f73e5d]">SKILL</span>
-                  <br />
-                  <span className="text-[#00a8e8]">ASSESSMENT</span>
-                  <br />
-                  <span className="text-[#f6c648]">LIBRARY</span>
-                </h2>
-              </div>
-
-              <div className="grid grid-cols-3 gap-4 mb-6">
-                {/* Target icon */}
-                <div className="flex justify-center">
-                  <div className="w-16 h-16 relative">
-                    <div className="w-16 h-16 rounded-full border-2 border-[#f73e5d] flex items-center justify-center">
-                      <div className="w-12 h-12 rounded-full border-2 border-[#f73e5d] flex items-center justify-center">
-                        <div className="w-8 h-8 rounded-full border-2 border-[#f73e5d] flex items-center justify-center">
-                          <div className="w-2 h-2 bg-[#00a8e8] rounded-full"></div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="absolute top-3 right-0 w-4 h-1 bg-[#00a8e8] transform rotate-45"></div>
-                  </div>
-                </div>
-
-                {/* Chart icon */}
-                <div className="flex justify-center">
-                  <div className="w-16 h-16">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path
-                        d="M18 20V10"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M12 20V4"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M6 20V14"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </div>
-                </div>
-
-                {/* Play button */}
-                <div className="flex justify-center">
-                  <div className="w-16 h-16 rounded-full bg-gray-200 flex items-center justify-center cursor-pointer hover:bg-gray-300 transition-colors">
-                    <Play className="w-8 h-8 text-gray-700 ml-1" />
-                  </div>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-3 gap-4 mt-auto">
-                {/* Magnifying glass */}
-                <div className="flex justify-center">
-                  <div className="w-16 h-16">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path
-                        d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M21 21L16.65 16.65"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </div>
-                </div>
-
-                {/* Users icon */}
-                <div className="flex justify-center">
-                  <div className="w-16 h-16">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path
-                        d="M17 21V19C17 16.7909 15.2091 15 13 15H5C2.79086 15 1 16.7909 1 19V21"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M23 21V19C22.9986 17.1771 21.765 15.5857 20 15.13"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M16 3.13C17.7699 3.58317 19.0078 5.17799 19.0078 7.005C19.0078 8.83201 17.7699 10.4268 16 10.88"
-                        stroke="#00a8e8"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </div>
-                </div>
-
-                {/* Chart/report icon */}
-                <div className="flex justify-center">
-                  <div className="w-16 h-16">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path
-                        d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z"
-                        stroke="#f6c648"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M14 2V8H20"
-                        stroke="#f6c648"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M16 13H8"
-                        stroke="#f6c648"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M16 17H8"
-                        stroke="#f6c648"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                      <path
-                        d="M10 9H9H8"
-                        stroke="#f6c648"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div>
+            <Image
+              src="/images/homepage/8.png"
+              alt="Skill Assessment Library"
+              width={650}
+              height={480}
+              className="w-full h-auto object-contain"
+            />
           </div>
 
           {/* Right side - Login Form */}

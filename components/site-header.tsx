@@ -19,25 +19,28 @@ export default function SiteHeader() {
       <nav className="flex flex-col w-full md:w-4/5 lg:w-3/5 xl:w-1/2 mx-auto bg-[#335f92] text-white rounded-b-3xl">
         <div className="flex items-center px-4 py-2">
           {/* Logo */}
-          <Link
-            href="/"
-            className={`md:hidden relative group py-4 px-2 text-sm lg:text-base transition-all ${
-              pathname === "/" ? "text-yellow-400 font-semibold" : "text-white"
-            }`}
-          >
-            <div className="relative flex items-center">
-              <div className="w-auto h-10 flex items-center justify-start">
-                <Image
-                  src="/images/logo.png"
-                  alt="SkillKwiz Logo"
-                  width={100}
-                  height={30}
-                  className="w-auto h-auto max-h-12 object-contain"
-                  style={{ maxWidth: "100%" }}
-                />
-              </div>
+          <Link href="/" className="flex items-center gap-3.5 py-2 shrink-0">
+            {/* Logo Icon */}
+            <Image
+              src="/images/logo.png"
+              alt="SkillKwiz Logo"
+              width={68}
+              height={68}
+              priority
+              className="h-[58px] w-auto object-contain"
+            />
+
+            {/* Brand Text Stack */}
+            <div className="flex flex-col justify-center">
+              <span className="font-aardvark text-[#69226F] text-[28px] leading-[1.05] tracking-normal">
+                SkillKwiz
+              </span>
+              <span className="font-gardens text-[#000000] text-[16px] leading-[1.1] mt-0.5">
+                How much do you know?
+              </span>
             </div>
           </Link>
+
 
           {/* Mobile Menu Button */}
           <button
@@ -54,68 +57,43 @@ export default function SiteHeader() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex md:items-center md:justify-center md:flex-1">
-            <Link
-              href="/"
-              className={`relative group py-4 px-2 text-sm lg:text-base md:px-4 transition-all ${
-                pathname === "/"
-                  ? "text-yellow-400 font-semibold"
-                  : "text-white"
-              }`}
-            >
-              <div className="relative flex items-center">
-                <div className="w-auto h-10 flex items-center justify-start">
-                  <Image
-                    src="/images/logo.png"
-                    alt="SkillKwiz Logo"
-                    width={100}
-                    height={30}
-                    className="w-auto h-auto max-h-12 object-contain"
-                    style={{ maxWidth: "100%" }}
-                  />
-                </div>
-              </div>
-            </Link>
 
             <Link
               href="/"
-              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${
-                pathname === "/"
-                  ? "text-yellow-400 font-semibold"
-                  : "text-white"
-              }`}
+              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/"
+                ? "text-yellow-400 font-semibold"
+                : "text-white"
+                }`}
             >
               <span>Home</span>
               <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gradient-to-r from-blue-600 to-yellow-400 transform scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100"></span>
             </Link>
             <Link
               href="/about"
-              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${
-                pathname === "/about"
-                  ? "text-yellow-400 font-semibold"
-                  : "text-white"
-              }`}
+              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/about"
+                ? "text-yellow-400 font-semibold"
+                : "text-white"
+                }`}
             >
               <span>About Us</span>
               <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gradient-to-r from-blue-600 to-yellow-400 transform scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100"></span>
             </Link>
             <Link
               href="/services"
-              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${
-                pathname === "/services"
-                  ? "text-yellow-400 font-semibold"
-                  : "text-white"
-              }`}
+              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/services"
+                ? "text-yellow-400 font-semibold"
+                : "text-white"
+                }`}
             >
               <span>Services</span>
               <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gradient-to-r from-blue-600 to-yellow-400 transform scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100"></span>
             </Link>
             <Link
               href="/blog"
-              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${
-                pathname === "/blog"
-                  ? "text-yellow-400 font-semibold"
-                  : "text-white"
-              }`}
+              className={`relative group py-4 px-2 text-sm md:px-4 lg:text-base transition-all ${pathname === "/blog"
+                ? "text-yellow-400 font-semibold"
+                : "text-white"
+                }`}
             >
               <span>Blog</span>
               <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gradient-to-r from-blue-600 to-yellow-400 transform scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100"></span>
