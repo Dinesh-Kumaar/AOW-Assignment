@@ -91,11 +91,8 @@ export default function LetterCarousel() {
               </div>
 
               <div className="flex flex-col h-full relative z-10">
-                {/* Letters row */}
-                
-
                 {/* Content */}
-                <div className="px-6 py-6">
+                <div className="px-6 py-10">
                   <h5 className="inline-block font-sans font-bold  md:text-4xl tracking-tight bg-gradient-to-r from-[#2356D8] via-[#8E9475] to-[#F4C921] bg-clip-text text-transparent">
                     {slide.title}
                   </h5>

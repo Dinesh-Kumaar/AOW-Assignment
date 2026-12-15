@@ -61,7 +61,7 @@ export default function HomePage() {
       {/* Main container with relative positioning */}
       <div className="relative">
         {/* Video Section at the top */}
-         <div className="mt-8 mb-12">
+         <div className=" mb-12">
             <LetterCarousel />
           </div>
 
