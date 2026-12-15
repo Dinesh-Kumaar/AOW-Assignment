@@ -6,8 +6,7 @@ export default function BlogPage() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   const indicatorClasses = (index: number) =>
-    `h-1.5 rounded-full transition-all duration-300 ${
-      hoveredIndex === index ? "w-64 bg-[#00418d]" : "w-24 bg-[#c3dfff]"
+    `h-1.5 rounded-full transition-all duration-300 ${hoveredIndex === index ? "w-64 bg-[#00418d]" : "w-24 bg-[#c3dfff]"
     }`;
 
   const blogPosts = [
@@ -67,9 +66,12 @@ export default function BlogPage() {
                     />
                   </div>
                   <h3 className="text-lg font-bold mb-1">{post.title}</h3>
-                  <p className="text-sm text-[#00418d] font-medium">
-                    {post.subtitle}
-                  </p>
+                  <a
+                    href="/downloads/SkillKwiz-dummy-file.pdf"
+                    download="SkillKwiz-dummy-file.pdf"
+                    className="text-sm text-[#00418d] font-medium"
+                  > {post.subtitle} 
+                  </a>
                 </div>
               ))}
             </div>

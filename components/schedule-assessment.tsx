@@ -5,6 +5,7 @@ import { Info, Calendar, Clock } from "lucide-react";
 
 export default function ScheduleAssessment() {
   const [selectedCompany, setSelectedCompany] = useState<string>("microsoft");
+  const [showPopup, setShowPopup] = useState<boolean>(false);
 
   return (
     <div className="text-white">
@@ -267,10 +268,38 @@ export default function ScheduleAssessment() {
 
         {/* Submit Button */}
         <div className="flex justify-center mt-8">
-          <button className="px-20 py-2 rounded bg-gradient-to-r from-[#4ECDC4] to-[#2d8a84] text-white hover:opacity-90">
+          <button
+            type="button"
+            onClick={() => setShowPopup(true)}
+           className="px-20 py-2 rounded bg-gradient-to-r from-[#4ECDC4] to-[#2d8a84] text-white hover:opacity-90">
             Submit
           </button>
         </div>
+        {showPopup && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 px-4"
+          onClick={() => setShowPopup(false)}
+        >
+          <div
+            className="w-full max-w-md bg-white text-gray-800 rounded-xl shadow-2xl px-8 py-10 flex flex-col items-center justify-center text-center"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <h3 className="text-2xl font-semibold text-gray-900 mb-2">
+              Thank You!
+            </h3>
+            <p className="text-gray-600 mb-8">
+              Your assessment slot has been scheduled successfully.
+            </p>
+            <button
+              type="button"
+              onClick={() => setShowPopup(false)}
+              className="px-7 py-2.5 bg-[#336699] hover:bg-[#27507a] text-white font-medium rounded-md transition-colors cursor-pointer"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      )}
       </div>
     </div>
   );
